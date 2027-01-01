@@ -1,0 +1,14 @@
+streamlit
+fastapi
+uvicorn
+requests
+transformers
+sentence-transformers
+torch
+accelerate
+safetensors
+pymupdf
+reportlab
+numpy
+pandas
+scikit-learn
